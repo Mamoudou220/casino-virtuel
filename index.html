@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Casino Virtuel - Roulette</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="casino">
+<h1>🎰 Casino Virtuel 🎰</h1>
+
+<div class="wallet">
+<p>💰 Joueur : <span id="playerMoney">100</span></p>
+<p>🏦 Casino : <span id="casinoMoney">0</span></p>
+</div>
+<label>Choisissez votre mise :</label>
+<select id="choice">
+<option value="">-- Choisissez --</option>
+<option value="pair">Pair</option>
+<option value="impair">Impair</option>
+</select>
+<label>Montant (en milliers FCFA)</label>
+<input type="number" id="bet" min="1">
+<button onclick="play()">Go !</button>
+<p id="result"></p>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
